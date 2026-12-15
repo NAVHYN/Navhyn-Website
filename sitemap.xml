@@ -1,16 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.navhyn.ca/index.html</loc>
+    <loc>https://www.navhyn.ca/</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHome.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHomeFr.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-home/FranceHome.html" />
+    <xhtml:link rel="alternate" hreflang="en-FR" href="https://www.navhyn.ca/screens/france-home/FranceHomeEn.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHome.html" />
+    <xhtml:link rel="alternate" hreflang="en-CH" href="https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHomeEn.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/usa-home/UsaHome.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.navhyn.ca/" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/canada-home/CanadaHome.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHome.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHomeFr.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-home/FranceHome.html" />
+    <xhtml:link rel="alternate" hreflang="en-FR" href="https://www.navhyn.ca/screens/france-home/FranceHomeEn.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHome.html" />
+    <xhtml:link rel="alternate" hreflang="en-CH" href="https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHomeEn.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/usa-home/UsaHome.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.navhyn.ca/" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/canada-home/CanadaHomeFr.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHome.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHomeFr.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-home/FranceHome.html" />
+    <xhtml:link rel="alternate" hreflang="en-FR" href="https://www.navhyn.ca/screens/france-home/FranceHomeEn.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHome.html" />
+    <xhtml:link rel="alternate" hreflang="en-CH" href="https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHomeEn.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/usa-home/UsaHome.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.navhyn.ca/" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/careers/Careers.html</loc>
@@ -19,10 +43,18 @@
   <url>
     <loc>https://www.navhyn.ca/screens/ch-service-accounting/ChServiceAccounting.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/service-canadian-accounting/ServiceCanadianAccounting.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-service-accounting/FranceServiceAccounting.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/ch-service-accounting/ChServiceAccounting.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/us-service-accounting/UsServiceAccounting.html" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/ch-service-talent/ChServiceTalent.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/service-talent-acquisition/ServiceTalentAcquisition.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-service-talent-acquisition/FranceServiceTalentAcquisition.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/ch-service-talent/ChServiceTalent.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/us-service-talent/UsServiceTalent.html" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/contact/Contact.html</loc>
@@ -31,33 +63,61 @@
   <url>
     <loc>https://www.navhyn.ca/screens/france-home/FranceHome.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHome.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHomeFr.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-home/FranceHome.html" />
+    <xhtml:link rel="alternate" hreflang="en-FR" href="https://www.navhyn.ca/screens/france-home/FranceHomeEn.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHome.html" />
+    <xhtml:link rel="alternate" hreflang="en-CH" href="https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHomeEn.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/usa-home/UsaHome.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.navhyn.ca/" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/france-home/FranceHomeEn.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHome.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHomeFr.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-home/FranceHome.html" />
+    <xhtml:link rel="alternate" hreflang="en-FR" href="https://www.navhyn.ca/screens/france-home/FranceHomeEn.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHome.html" />
+    <xhtml:link rel="alternate" hreflang="en-CH" href="https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHomeEn.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/usa-home/UsaHome.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.navhyn.ca/" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/france-service-accounting/FranceServiceAccounting.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/service-canadian-accounting/ServiceCanadianAccounting.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-service-accounting/FranceServiceAccounting.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/ch-service-accounting/ChServiceAccounting.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/us-service-accounting/UsServiceAccounting.html" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/france-service-eor/FranceServiceEor.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/service-eor/ServiceEor.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-service-eor/FranceServiceEor.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/switzerland-service-eor/SwitzerlandServiceEor.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/us-service-eor/UsServiceEor.html" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/france-service-managed-office/FranceServiceManagedOffice.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/service-managed-office/ServiceManagedOffice.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-service-managed-office/FranceServiceManagedOffice.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/switzerland-service-managed-office/SwitzerlandServiceManagedOffice.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/us-service-office/UsServiceOffice.html" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/france-service-talent-acquisition/FranceServiceTalentAcquisition.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/service-talent-acquisition/ServiceTalentAcquisition.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-service-talent-acquisition/FranceServiceTalentAcquisition.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/ch-service-talent/ChServiceTalent.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/us-service-talent/UsServiceTalent.html" />
   </url>
   <url>
-    <loc>https://www.navhyn.ca/screens/insights-article-fr-ch/InsightsArticleFrCh.html</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://www.navhyn.ca/screens/insights-article-tax/InsightsArticleTax.html</loc>
+    <loc>https://www.navhyn.ca/screens/insights-blog/InsightsBlog.html</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
@@ -65,59 +125,128 @@
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://www.navhyn.ca/screens/insights-blog/InsightsBlog.html</loc>
+    <loc>https://www.navhyn.ca/screens/insights-article-tax/InsightsArticleTax.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/insights-article-fr-ch/InsightsArticleFrCh.html</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/service-canadian-accounting/ServiceCanadianAccounting.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/service-canadian-accounting/ServiceCanadianAccounting.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-service-accounting/FranceServiceAccounting.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/ch-service-accounting/ChServiceAccounting.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/us-service-accounting/UsServiceAccounting.html" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/service-eor/ServiceEor.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/service-eor/ServiceEor.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-service-eor/FranceServiceEor.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/switzerland-service-eor/SwitzerlandServiceEor.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/us-service-eor/UsServiceEor.html" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/service-managed-office/ServiceManagedOffice.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/service-managed-office/ServiceManagedOffice.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-service-managed-office/FranceServiceManagedOffice.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/switzerland-service-managed-office/SwitzerlandServiceManagedOffice.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/us-service-office/UsServiceOffice.html" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/service-talent-acquisition/ServiceTalentAcquisition.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/service-talent-acquisition/ServiceTalentAcquisition.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-service-talent-acquisition/FranceServiceTalentAcquisition.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/ch-service-talent/ChServiceTalent.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/us-service-talent/UsServiceTalent.html" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHome.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHome.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHomeFr.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-home/FranceHome.html" />
+    <xhtml:link rel="alternate" hreflang="en-FR" href="https://www.navhyn.ca/screens/france-home/FranceHomeEn.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHome.html" />
+    <xhtml:link rel="alternate" hreflang="en-CH" href="https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHomeEn.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/usa-home/UsaHome.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.navhyn.ca/" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHomeEn.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHome.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHomeFr.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-home/FranceHome.html" />
+    <xhtml:link rel="alternate" hreflang="en-FR" href="https://www.navhyn.ca/screens/france-home/FranceHomeEn.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHome.html" />
+    <xhtml:link rel="alternate" hreflang="en-CH" href="https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHomeEn.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/usa-home/UsaHome.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.navhyn.ca/" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/switzerland-service-eor/SwitzerlandServiceEor.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/service-eor/ServiceEor.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-service-eor/FranceServiceEor.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/switzerland-service-eor/SwitzerlandServiceEor.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/us-service-eor/UsServiceEor.html" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/switzerland-service-managed-office/SwitzerlandServiceManagedOffice.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/service-managed-office/ServiceManagedOffice.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-service-managed-office/FranceServiceManagedOffice.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/switzerland-service-managed-office/SwitzerlandServiceManagedOffice.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/us-service-office/UsServiceOffice.html" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/us-service-accounting/UsServiceAccounting.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/service-canadian-accounting/ServiceCanadianAccounting.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-service-accounting/FranceServiceAccounting.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/ch-service-accounting/ChServiceAccounting.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/us-service-accounting/UsServiceAccounting.html" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/us-service-eor/UsServiceEor.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/service-eor/ServiceEor.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-service-eor/FranceServiceEor.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/switzerland-service-eor/SwitzerlandServiceEor.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/us-service-eor/UsServiceEor.html" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/us-service-office/UsServiceOffice.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/service-managed-office/ServiceManagedOffice.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-service-managed-office/FranceServiceManagedOffice.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/switzerland-service-managed-office/SwitzerlandServiceManagedOffice.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/us-service-office/UsServiceOffice.html" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/us-service-talent/UsServiceTalent.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/service-talent-acquisition/ServiceTalentAcquisition.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-service-talent-acquisition/FranceServiceTalentAcquisition.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/ch-service-talent/ChServiceTalent.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/us-service-talent/UsServiceTalent.html" />
   </url>
   <url>
     <loc>https://www.navhyn.ca/screens/usa-home/UsaHome.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHome.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHomeFr.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-home/FranceHome.html" />
+    <xhtml:link rel="alternate" hreflang="en-FR" href="https://www.navhyn.ca/screens/france-home/FranceHomeEn.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHome.html" />
+    <xhtml:link rel="alternate" hreflang="en-CH" href="https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHomeEn.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/usa-home/UsaHome.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.navhyn.ca/" />
   </url>
 </urlset>
+
