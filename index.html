@@ -33,6 +33,11 @@
   </script>
   <script>
     (function() {
+      // Let search engine crawlers index the root hub and each regional homepage independently
+      if (/bot|crawl|spider|slurp|googlebot|bingbot|duckduckbot|yandex/i.test(navigator.userAgent || '')) {
+        return;
+      }
+
       const lang = (navigator.language || 'en-CA').toLowerCase();
 
       function routeByCountry(countryCode) {
@@ -123,3 +128,4 @@
   </main>
 </body>
 </html>
+
