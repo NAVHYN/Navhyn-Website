@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NAVHYN | Cross-Border Business Support, EOR, Managed Office &amp; Accounting</title>
   <meta name="description" content="Select your NAVHYN country hub: Canada (EN/FR), France (FR/EN), Switzerland (FR/EN), or United States (EN).">
-  <link rel="canonical" href="https://www.navhyn.ca/index.html">
+  <link rel="canonical" href="https://www.navhyn.ca/">
   <link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHome.html">
   <link rel="alternate" hreflang="fr-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHomeFr.html">
   <link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/france-home/FranceHome.html">
@@ -13,12 +13,12 @@
   <link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHome.html">
   <link rel="alternate" hreflang="en-CH" href="https://www.navhyn.ca/screens/switzerland-home/SwitzerlandHomeEn.html">
   <link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/usa-home/UsaHome.html">
-  <link rel="alternate" hreflang="x-default" href="https://www.navhyn.ca/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.navhyn.ca/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NAVHYN">
   <meta property="og:title" content="NAVHYN | Cross-Border Business Support, EOR, Managed Office &amp; Accounting">
   <meta property="og:description" content="Select your NAVHYN country hub: Canada (EN/FR), France (FR/EN), Switzerland (FR/EN), or United States (EN).">
-  <meta property="og:url" content="https://www.navhyn.ca/index.html">
+  <meta property="og:url" content="https://www.navhyn.ca/">
   <meta property="og:image" content="https://www.navhyn.ca/images/hero_cross_border_office.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
@@ -34,27 +34,87 @@
   <script>
     (function() {
       const lang = (navigator.language || 'en-CA').toLowerCase();
-      if (lang === 'fr-ca') {
-        window.location.replace('screens/canada-home/CanadaHomeFr.html');
-      } else if (lang.startsWith('fr-fr') || lang === 'fr') {
-        window.location.replace('screens/france-home/FranceHome.html');
-      } else if (lang === 'en-ch') {
-        window.location.replace('screens/switzerland-home/SwitzerlandHomeEn.html');
-      } else if (lang.includes('ch')) {
-        window.location.replace('screens/switzerland-home/SwitzerlandHome.html');
-      } else if (lang.includes('en-us')) {
-        window.location.replace('screens/usa-home/UsaHome.html');
-      } else {
-        window.location.replace('screens/canada-home/CanadaHome.html');
+
+      function routeByCountry(countryCode) {
+        const cc = (countryCode || '').toUpperCase();
+        if (cc === 'FR') {
+          window.location.replace('screens/france-home/FranceHome.html');
+          return true;
+        }
+        if (cc === 'CH') {
+          window.location.replace('screens/switzerland-home/SwitzerlandHome.html');
+          return true;
+        }
+        if (cc === 'CA') {
+          if (lang.startsWith('fr')) {
+            window.location.replace('screens/canada-home/CanadaHomeFr.html');
+          } else {
+            window.location.replace('screens/canada-home/CanadaHome.html');
+          }
+          return true;
+        }
+        if (cc === 'US') {
+          window.location.replace('screens/usa-home/UsaHome.html');
+          return true;
+        }
+        return false;
       }
+
+      function routeByLanguageFallback() {
+        if (lang === 'fr-ca') {
+          window.location.replace('screens/canada-home/CanadaHomeFr.html');
+        } else if (lang.startsWith('fr-fr') || lang === 'fr') {
+          window.location.replace('screens/france-home/FranceHome.html');
+        } else if (lang === 'en-ch') {
+          window.location.replace('screens/switzerland-home/SwitzerlandHomeEn.html');
+        } else if (lang.includes('ch')) {
+          window.location.replace('screens/switzerland-home/SwitzerlandHome.html');
+        } else if (lang.includes('en-us')) {
+          window.location.replace('screens/usa-home/UsaHome.html');
+        } else {
+          window.location.replace('screens/canada-home/CanadaHome.html');
+        }
+      }
+
+      async function detectAndRoute() {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 1800);
+
+        try {
+          const res = await fetch('https://api.country.is/', { signal: controller.signal });
+          if (res.ok) {
+            const data = await res.json();
+            clearTimeout(timer);
+            if (routeByCountry(data.country)) return;
+          }
+        } catch (e) {
+          // Try secondary GeoIP provider
+        }
+
+        try {
+          const res2 = await fetch('https://get.geojs.io/v1/ip/country.json', { signal: controller.signal });
+          if (res2.ok) {
+            const data2 = await res2.json();
+            clearTimeout(timer);
+            if (routeByCountry(data2.country)) return;
+          }
+        } catch (e) {
+          // Fallback to browser language
+        }
+
+        clearTimeout(timer);
+        routeByLanguageFallback();
+      }
+
+      detectAndRoute();
     })();
   </script>
 </head>
-<body>
-  <main>
-    <h1>NAVHYN — Cross-Border Business Support</h1>
-    <p>Redirecting to your regional NAVHYN hub:</p>
-    <ul>
+<body style="font-family: system-ui, -apple-system, sans-serif; color: #0f172a; display: flex; min-height: 100vh; align-items: center; justify-content: center; margin: 0; padding: 24px;">
+  <main style="max-width: 480px; text-align: center;">
+    <h1 style="font-size: 1.25rem; margin-bottom: 0.5rem;">NAVHYN — Cross-Border Business Support</h1>
+    <p style="color: #475569; margin-bottom: 1rem;">Detecting your region and redirecting to your local NAVHYN hub...</p>
+    <ul style="list-style: none; padding: 0; line-height: 1.9;">
       <li><a href="screens/canada-home/CanadaHome.html">Canada (English)</a> | <a href="screens/canada-home/CanadaHomeFr.html">Canada (Français)</a></li>
       <li><a href="screens/france-home/FranceHome.html">France (Français)</a> | <a href="screens/france-home/FranceHomeEn.html">France (English)</a></li>
       <li><a href="screens/switzerland-home/SwitzerlandHome.html">Switzerland (Français)</a> | <a href="screens/switzerland-home/SwitzerlandHomeEn.html">Switzerland (English)</a></li>
