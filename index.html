@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NAVHYN | Cross-Border Business Support, EOR, Managed Office &amp; Accounting</title>
+  <title>NAVHYN | India EOR, Remote Teams, Accounting &amp; Custom Software</title>
   <meta name="description" content="Select your NAVHYN country hub: Canada (EN/FR), France (FR/EN), Switzerland (FR/EN), or United States (EN).">
   <link rel="canonical" href="https://www.navhyn.ca/">
   <link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/canada-home/CanadaHome.html">
@@ -16,7 +16,7 @@
   <link rel="alternate" hreflang="x-default" href="https://www.navhyn.ca/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NAVHYN">
-  <meta property="og:title" content="NAVHYN | Cross-Border Business Support, EOR, Managed Office &amp; Accounting">
+  <meta property="og:title" content="NAVHYN | India EOR, Remote Teams, Accounting &amp; Custom Software">
   <meta property="og:description" content="Select your NAVHYN country hub: Canada (EN/FR), France (FR/EN), Switzerland (FR/EN), or United States (EN).">
   <meta property="og:url" content="https://www.navhyn.ca/">
   <meta property="og:image" content="https://www.navhyn.ca/images/hero_cross_border_office.jpg">
@@ -40,17 +40,24 @@
 
       const lang = (navigator.language || 'en-CA').toLowerCase();
 
+      function saveCountry(code) {
+        try { localStorage.setItem('navhyn_country', code); } catch (e) {}
+      }
+
       function routeByCountry(countryCode) {
         const cc = (countryCode || '').toUpperCase();
         if (cc === 'FR') {
+          saveCountry('fr');
           window.location.replace('screens/france-home/FranceHome.html');
           return true;
         }
         if (cc === 'CH') {
+          saveCountry('ch');
           window.location.replace('screens/switzerland-home/SwitzerlandHome.html');
           return true;
         }
         if (cc === 'CA') {
+          saveCountry('ca');
           if (lang.startsWith('fr')) {
             window.location.replace('screens/canada-home/CanadaHomeFr.html');
           } else {
@@ -59,6 +66,7 @@
           return true;
         }
         if (cc === 'US') {
+          saveCountry('us');
           window.location.replace('screens/usa-home/UsaHome.html');
           return true;
         }
@@ -67,16 +75,22 @@
 
       function routeByLanguageFallback() {
         if (lang === 'fr-ca') {
+          saveCountry('ca');
           window.location.replace('screens/canada-home/CanadaHomeFr.html');
         } else if (lang.startsWith('fr-fr') || lang === 'fr') {
+          saveCountry('fr');
           window.location.replace('screens/france-home/FranceHome.html');
         } else if (lang === 'en-ch') {
+          saveCountry('ch');
           window.location.replace('screens/switzerland-home/SwitzerlandHomeEn.html');
         } else if (lang.includes('ch')) {
+          saveCountry('ch');
           window.location.replace('screens/switzerland-home/SwitzerlandHome.html');
         } else if (lang.includes('en-us')) {
+          saveCountry('us');
           window.location.replace('screens/usa-home/UsaHome.html');
         } else {
+          saveCountry('ca');
           window.location.replace('screens/canada-home/CanadaHome.html');
         }
       }
@@ -117,7 +131,7 @@
 </head>
 <body style="font-family: system-ui, -apple-system, sans-serif; color: #0f172a; display: flex; min-height: 100vh; align-items: center; justify-content: center; margin: 0; padding: 24px;">
   <main style="max-width: 480px; text-align: center;">
-    <h1 style="font-size: 1.25rem; margin-bottom: 0.5rem;">NAVHYN — Cross-Border Business Support</h1>
+    <h1 style="font-size: 1.25rem; margin-bottom: 0.5rem;">NAVHYN — India EOR, Remote Teams &amp; Software</h1>
     <p style="color: #475569; margin-bottom: 1rem;">Detecting your region and redirecting to your local NAVHYN hub...</p>
     <ul style="list-style: none; padding: 0; line-height: 1.9;">
       <li><a href="screens/canada-home/CanadaHome.html">Canada (English)</a> | <a href="screens/canada-home/CanadaHomeFr.html">Canada (Français)</a></li>
