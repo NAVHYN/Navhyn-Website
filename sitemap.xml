@@ -248,5 +248,262 @@
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/usa-home/UsaHome.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.navhyn.ca/" />
   </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-service-software/DigitalServiceSoftware.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-service-mobile/DigitalServiceMobile.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-service-web-ux/DigitalServiceWebUx.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-service-marketing-seo/DigitalServiceMarketingSeo.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-service-api-integration/DigitalServiceApiIntegration.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-service-it-consulting/DigitalServiceItConsulting.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-use-cases/DigitalUseCases.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-use-cases/UseCaseCustomUiIntegration.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-canada/DigitalCanada.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-canada/DigitalCanada.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-france/DigitalFrance.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-switzerland/DigitalSwitzerland.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-usa/DigitalUsa.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-france/DigitalFrance.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-canada/DigitalCanada.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-france/DigitalFrance.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-switzerland/DigitalSwitzerland.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-usa/DigitalUsa.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-switzerland/DigitalSwitzerland.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-canada/DigitalCanada.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-france/DigitalFrance.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-switzerland/DigitalSwitzerland.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-usa/DigitalUsa.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-usa/DigitalUsa.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-canada/DigitalCanada.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-france/DigitalFrance.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-switzerland/DigitalSwitzerland.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-usa/DigitalUsa.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-ca-software/DigitalCaSoftware.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-software/DigitalCaSoftware.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-software/DigitalFrSoftware.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-software/DigitalChSoftware.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-software/DigitalUsSoftware.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-ca-mobile/DigitalCaMobile.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-mobile/DigitalCaMobile.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-mobile/DigitalFrMobile.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-mobile/DigitalChMobile.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-mobile/DigitalUsMobile.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-ca-web-ux/DigitalCaWebUx.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-web-ux/DigitalCaWebUx.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-web-ux/DigitalFrWebUx.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-web-ux/DigitalChWebUx.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-web-ux/DigitalUsWebUx.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-ca-marketing-seo/DigitalCaMarketingSeo.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-marketing-seo/DigitalCaMarketingSeo.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-marketing-seo/DigitalFrMarketingSeo.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-marketing-seo/DigitalChMarketingSeo.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-marketing-seo/DigitalUsMarketingSeo.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-ca-api-integration/DigitalCaApiIntegration.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-api-integration/DigitalCaApiIntegration.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-api-integration/DigitalFrApiIntegration.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-api-integration/DigitalChApiIntegration.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-api-integration/DigitalUsApiIntegration.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-ca-it-consulting/DigitalCaItConsulting.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-it-consulting/DigitalCaItConsulting.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-it-consulting/DigitalFrItConsulting.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-it-consulting/DigitalChItConsulting.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-it-consulting/DigitalUsItConsulting.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-fr-software/DigitalFrSoftware.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-software/DigitalCaSoftware.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-software/DigitalFrSoftware.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-software/DigitalChSoftware.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-software/DigitalUsSoftware.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-fr-mobile/DigitalFrMobile.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-mobile/DigitalCaMobile.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-mobile/DigitalFrMobile.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-mobile/DigitalChMobile.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-mobile/DigitalUsMobile.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-fr-web-ux/DigitalFrWebUx.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-web-ux/DigitalCaWebUx.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-web-ux/DigitalFrWebUx.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-web-ux/DigitalChWebUx.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-web-ux/DigitalUsWebUx.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-fr-marketing-seo/DigitalFrMarketingSeo.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-marketing-seo/DigitalCaMarketingSeo.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-marketing-seo/DigitalFrMarketingSeo.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-marketing-seo/DigitalChMarketingSeo.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-marketing-seo/DigitalUsMarketingSeo.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-fr-api-integration/DigitalFrApiIntegration.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-api-integration/DigitalCaApiIntegration.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-api-integration/DigitalFrApiIntegration.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-api-integration/DigitalChApiIntegration.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-api-integration/DigitalUsApiIntegration.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-fr-it-consulting/DigitalFrItConsulting.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-it-consulting/DigitalCaItConsulting.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-it-consulting/DigitalFrItConsulting.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-it-consulting/DigitalChItConsulting.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-it-consulting/DigitalUsItConsulting.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-ch-software/DigitalChSoftware.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-software/DigitalCaSoftware.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-software/DigitalFrSoftware.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-software/DigitalChSoftware.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-software/DigitalUsSoftware.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-ch-mobile/DigitalChMobile.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-mobile/DigitalCaMobile.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-mobile/DigitalFrMobile.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-mobile/DigitalChMobile.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-mobile/DigitalUsMobile.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-ch-web-ux/DigitalChWebUx.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-web-ux/DigitalCaWebUx.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-web-ux/DigitalFrWebUx.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-web-ux/DigitalChWebUx.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-web-ux/DigitalUsWebUx.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-ch-marketing-seo/DigitalChMarketingSeo.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-marketing-seo/DigitalCaMarketingSeo.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-marketing-seo/DigitalFrMarketingSeo.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-marketing-seo/DigitalChMarketingSeo.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-marketing-seo/DigitalUsMarketingSeo.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-ch-api-integration/DigitalChApiIntegration.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-api-integration/DigitalCaApiIntegration.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-api-integration/DigitalFrApiIntegration.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-api-integration/DigitalChApiIntegration.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-api-integration/DigitalUsApiIntegration.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-ch-it-consulting/DigitalChItConsulting.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-it-consulting/DigitalCaItConsulting.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-it-consulting/DigitalFrItConsulting.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-it-consulting/DigitalChItConsulting.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-it-consulting/DigitalUsItConsulting.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-us-software/DigitalUsSoftware.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-software/DigitalCaSoftware.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-software/DigitalFrSoftware.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-software/DigitalChSoftware.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-software/DigitalUsSoftware.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-us-mobile/DigitalUsMobile.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-mobile/DigitalCaMobile.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-mobile/DigitalFrMobile.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-mobile/DigitalChMobile.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-mobile/DigitalUsMobile.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-us-web-ux/DigitalUsWebUx.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-web-ux/DigitalCaWebUx.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-web-ux/DigitalFrWebUx.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-web-ux/DigitalChWebUx.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-web-ux/DigitalUsWebUx.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-us-marketing-seo/DigitalUsMarketingSeo.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-marketing-seo/DigitalCaMarketingSeo.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-marketing-seo/DigitalFrMarketingSeo.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-marketing-seo/DigitalChMarketingSeo.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-marketing-seo/DigitalUsMarketingSeo.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-us-api-integration/DigitalUsApiIntegration.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-api-integration/DigitalCaApiIntegration.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-api-integration/DigitalFrApiIntegration.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-api-integration/DigitalChApiIntegration.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-api-integration/DigitalUsApiIntegration.html" />
+  </url>
+  <url>
+    <loc>https://www.navhyn.ca/screens/digital-us-it-consulting/DigitalUsItConsulting.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.navhyn.ca/screens/digital-ca-it-consulting/DigitalCaItConsulting.html" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.ca/screens/digital-fr-it-consulting/DigitalFrItConsulting.html" />
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.ca/screens/digital-ch-it-consulting/DigitalChItConsulting.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.navhyn.ca/screens/digital-us-it-consulting/DigitalUsItConsulting.html" />
+  </url>
 </urlset>
+
 
