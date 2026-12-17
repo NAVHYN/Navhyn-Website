@@ -1,0 +1,519 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Use Cases | NAVHYN Digital</title>
+  <meta name="description" content="Explore real-world NAVHYN Digital use cases: custom frontend UIs, legacy software integration, enterprise platforms, and API engineering.">
+  <link rel="canonical" href="https://www.navhyn.ca/screens/digital-use-cases/DigitalUseCases.html">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-gold': '#B4863E',
+        'brand-teal': '#0D7377',
+        'success': '#157347',
+        'on-success': '#FFFFFF',
+        'warning': '#9A6715',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#002541',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0B3B60',
+        'light-on-primary-container': '#D0E4FF',
+        'light-secondary': '#00696D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#9DF0F4',
+        'light-on-secondary-container': '#003739',
+        'light-tertiary': '#331F00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDB',
+        'light-on-tertiary-container': '#442B00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-surface': '#F8F9FF',
+        'light-on-surface': '#0E1D2B',
+        'light-surface-container': '#E4EFFF',
+        'light-surface-container-low': '#EEF4FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-on-surface-variant': '#42474E',
+        'light-outline': '#73777F',
+        'light-outline-variant': '#C2C7CF',
+        'dark-primary': '#A3CAF6',
+        'dark-on-primary': '#003256',
+        'dark-primary-container': '#0B3B60',
+        'dark-on-primary-container': '#D0E4FF',
+        'dark-secondary': '#81D4D8',
+        'dark-on-secondary': '#003739',
+        'dark-secondary-container': '#004F52',
+        'dark-on-secondary-container': '#9DF0F4',
+        'dark-tertiary': '#F2BE70',
+        'dark-on-tertiary': '#442B00',
+        'dark-tertiary-container': '#4F3300',
+        'dark-on-tertiary-container': '#FFDDB1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690004',
+        'dark-surface': '#061423',
+        'dark-on-surface': '#D5E4F8',
+        'dark-surface-container': '#12212F',
+        'dark-surface-container-low': '#0E1D2B',
+        'dark-surface-container-lowest': '#020F1D',
+        'dark-on-surface-variant': '#C2C7CF',
+        'dark-outline': '#8C9199',
+        'dark-outline-variant': '#42474E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Ubuntu"', 'sans-serif'],
+        'body': ['"Ubuntu"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1.0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '400' }],
+        'mono-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;family=Ubuntu:wght@400;500;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-dark-surface text-dark-on-surface border-b border-dark-outline-variant">
+    <div class="max-w-[1240px] mx-auto px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <span class="font-mono text-label-sm text-dark-secondary uppercase tracking-wider">NAVHYN DIGITAL · USE CASES</span>
+        <nav aria-label="Country hubs" class="hidden sm:flex items-center gap-gutter-sm">
+          <a href="../canada-home/CanadaHome.html" class="font-mono text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Canada</a>
+          <span class="text-dark-outline" aria-hidden="true">/</span>
+          <a href="../france-home/FranceHome.html" class="font-mono text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">France</a>
+          <span class="text-dark-outline" aria-hidden="true">/</span>
+          <a href="../switzerland-home/SwitzerlandHome.html" class="font-mono text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Switzerland</a>
+          <span class="text-dark-outline" aria-hidden="true">/</span>
+          <a href="../usa-home/UsaHome.html" class="font-mono text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">USA</a>
+        </nav>
+      </div>
+      <a href="../canada-home/CanadaHome.html" class="font-mono text-label-sm text-dark-tertiary hover:text-dark-on-surface transition-colors inline-flex items-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_back</span>
+        <span>NAVHYN Global Hub</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-40">
+    <div class="max-w-[1240px] mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <a href="../canada-home/CanadaHome.html#services" class="flex items-center shrink-0">
+        <img src="../../uploads/navhyn-digital_transparent-background-7517e6.png" alt="NAVHYN Digital" class="h-10 w-auto object-contain" decoding="async">
+      </a>
+      <nav aria-label="Digital services navigation" class="hidden lg:flex items-center gap-gutter-md">
+        <a href="../digital-service-software/DigitalServiceSoftware.html" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">Custom Software</a>
+        <a href="../digital-service-mobile/DigitalServiceMobile.html" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">Mobile Apps</a>
+        <a href="../digital-service-web-ux/DigitalServiceWebUx.html" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">Web &amp; UI/UX</a>
+        <a href="../digital-service-marketing-seo/DigitalServiceMarketingSeo.html" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">Marketing &amp; SEO</a>
+        <a href="../digital-service-api-integration/DigitalServiceApiIntegration.html" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">API Integration</a>
+        <a href="../digital-service-it-consulting/DigitalServiceItConsulting.html" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">IT Consulting</a>
+        <a href="../digital-use-cases/DigitalUseCases.html" class="font-body text-label-lg text-light-secondary font-medium underline underline-offset-4">Use Cases</a>
+      </nav>
+      <a href="../contact/Contact.html?service=digital-use-cases" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-md bg-light-primary text-light-on-primary font-body font-medium hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+        <span data-design-text-token="label-lg">Scope your build</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero -->
+    <section class="bg-light-surface py-section border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center px-gutter-sm py-1 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm uppercase tracking-wider">CLIENT USE CASES · PORTFOLIO</span>
+          </div>
+          <h1 class="font-display text-display-lg text-light-primary text-balance" data-design-text-token="display-lg">
+            Real-World Software &amp; Integration Use Cases
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            See how NAVHYN Digital adapts technology to the way teams actually work—from building tailored frontend interfaces over existing software to connecting complex enterprise platforms.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="#use-cases-list" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary font-body font-medium hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Explore</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_downward</span>
+            </a>
+            <a href="../contact/Contact.html?service=digital-use-cases" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body font-medium hover:border-light-secondary hover:text-light-secondary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Discuss your project</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="bg-dark-surface text-dark-on-surface border border-dark-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-md">
+              <span class="font-mono text-label-sm text-dark-secondary uppercase tracking-wider">DELIVERY APPROACH</span>
+              <span class="font-mono text-label-sm text-dark-tertiary uppercase">CLIENT-FIRST</span>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <div class="bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-md">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant block mb-gutter-xs">SOLUTIONS</span>
+                <span class="font-display text-headline-md text-dark-on-surface">End-to-End</span>
+              </div>
+              <div class="bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-md">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant block mb-gutter-xs">OWNERSHIP</span>
+                <span class="font-display text-headline-md text-dark-secondary">100% IP</span>
+              </div>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between font-mono text-mono-md text-dark-on-surface-variant">
+                <span>Workflow Fit</span>
+                <span class="text-dark-secondary">Adapted to Daily Usage</span>
+              </div>
+              <div class="flex items-center justify-between font-mono text-mono-md text-dark-on-surface-variant">
+                <span>Integration</span>
+                <span class="text-dark-secondary">Connected to Your Stack</span>
+              </div>
+              <div class="flex items-center justify-between font-mono text-mono-md text-dark-on-surface-variant">
+                <span>Architecture</span>
+                <span class="text-dark-secondary">Scalable &amp; Maintainable</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Use Cases Glimpse Grid (Newest First) -->
+    <section id="use-cases-list" class="bg-light-surface-container-low py-section border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs max-w-prose">
+            <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary">Case Studies · Latest First</span>
+            <h2 class="font-headline text-headline-lg text-light-primary text-balance">Explore Client Solutions</h2>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+            Select any use case below to open the full architecture breakdown, challenge, and business outcome.
+          </p>
+        </div>
+
+        <div id="use-cases-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <noscript>
+            <p class="font-body text-body-md text-light-on-surface-variant">Enable JavaScript to load the latest NAVHYN Digital use cases.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA for Customised Solutions -->
+    <section id="contact-cta" class="bg-light-surface py-section border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-page-margin">
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-xl flex flex-col lg:flex-row lg:items-center lg:justify-between gap-gutter-xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary">Customised Solutions</span>
+            <h2 class="font-headline text-headline-lg text-light-primary text-balance">Facing a Similar Challenge in Your Daily Operations?</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Contact NAVHYN to discuss your workflows, software bottlenecks, or integration goals. Our team will work with you to design and build a customised solution adapted to how your business actually operates.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-md shrink-0">
+            <a href="../contact/Contact.html?service=digital-use-cases" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary font-body font-medium hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Contact NAVHYN</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="../digital-service-software/DigitalServiceSoftware.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body font-medium hover:border-light-secondary hover:text-light-secondary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Explore Services</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark-surface text-dark-on-surface border-t border-dark-outline-variant py-12">
+    <div class="max-w-[1240px] mx-auto px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-headline text-headline-md text-dark-on-surface tracking-wide">NAVHYN DIGITAL</span>
+        <p class="font-body text-body-md text-dark-on-surface-variant">Custom software, mobile apps, web engineering, APIs, and technical SEO.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-lg">
+        <a href="./DigitalUseCases.html" class="font-body text-body-md text-dark-secondary hover:underline">Use Cases</a>
+        <a href="../canada-home/CanadaHome.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-secondary">NAVHYN Global</a>
+        <a href="../contact/Contact.html?service=digital-use-cases" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-secondary">Contact</a>
+        <span class="font-mono text-label-sm text-dark-on-surface-variant">© 2026 NAVHYN Digital</span>
+      </div>
+    </div>
+  </footer>
+  <script>// Central data list for NAVHYN Digital Use Cases (automatically sorted newest-first)
+// To add a new use case:
+// 1. Duplicate DigitalUseCaseTemplate.html into a new file, fill in the details, remove noindex, and add its URL to sitemap.xml.
+// 2. Add a new object below with date in "YYYY-MM-DD" format. DigitalUseCases.html will render it at the top automatically.
+
+window.NAVHYN_USE_CASES = [
+  {
+    caseNumber: "Case 01",
+    date: "2026-12-16",
+    dateLabel: "Dec 16, 2026",
+    category: "UI/UX · Integration",
+    title: "Custom Frontend UI Integrated with Existing Client Software",
+    summary: "Replaced a rigid day-to-day interface with a requirement-driven frontend UI connected directly to the client's existing software.",
+    url: "./UseCaseCustomUiIntegration.html",
+    ctaLabel: "Read Use Case"
+  }
+];
+</script>
+  <script>
+    (function renderUseCasesGrid() {
+      const grid = document.getElementById('use-cases-grid');
+      if (!grid) return;
+
+      const items = Array.isArray(window.NAVHYN_USE_CASES) ? window.NAVHYN_USE_CASES : [
+        {
+          caseNumber: "Case 01",
+          date: "2026-12-16",
+          dateLabel: "Dec 16, 2026",
+          category: "UI/UX · Integration",
+          title: "Custom Frontend UI Integrated with Existing Client Software",
+          summary: "Replaced a rigid day-to-day interface with a requirement-driven frontend UI connected directly to the client's existing software.",
+          url: "./UseCaseCustomUiIntegration.html",
+          ctaLabel: "Read Use Case"
+        }
+      ];
+
+      const escapeHtml = (str) => String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+
+      const sorted = [...items].sort((a, b) =>
+        (b.date || '').localeCompare(a.date || '')
+      );
+
+      grid.innerHTML = sorted.map((item) => `
+        <article data-date="${escapeHtml(item.date)}" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full hover:border-light-secondary transition-colors">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="inline-flex items-center px-gutter-sm py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm uppercase tracking-wider">${escapeHtml(item.category)}</span>
+              <span class="font-mono text-label-sm text-light-on-surface-variant">${escapeHtml(item.dateLabel)}</span>
+            </div>
+            <h3 class="font-title text-title-lg text-light-primary">
+              <a href="${escapeHtml(item.url)}" class="hover:text-light-secondary transition-colors">${escapeHtml(item.title)}</a>
+            </h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              ${escapeHtml(item.summary)}
+            </p>
+          </div>
+          <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-mono text-label-sm text-light-secondary">${escapeHtml(item.caseNumber)}</span>
+            <a href="${escapeHtml(item.url)}" class="font-body text-label-lg text-light-primary hover:text-light-secondary inline-flex items-center gap-gutter-xs font-medium">
+              <span>${escapeHtml(item.ctaLabel || 'Read Use Case')}</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+      `).join('');
+    })();
+  </script>
+  <script>(function () {
+  var COUNTRY_HOME = {
+    ca: '../canada-home/CanadaHome.html',
+    'ca-fr': '../canada-home/CanadaHomeFr.html',
+    fr: '../france-home/FranceHome.html',
+    'fr-en': '../france-home/FranceHomeEn.html',
+    ch: '../switzerland-home/SwitzerlandHome.html',
+    'ch-en': '../switzerland-home/SwitzerlandHomeEn.html',
+    us: '../usa-home/UsaHome.html'
+  };
+
+  var COUNTRY_EOR = {
+    ca: '../service-eor/ServiceEor.html',
+    fr: '../france-service-eor/FranceServiceEor.html',
+    ch: '../switzerland-service-eor/SwitzerlandServiceEor.html',
+    us: '../us-service-eor/UsServiceEor.html'
+  };
+
+  var COUNTRY_DIGITAL_HUB = {
+    ca: '../digital-canada/DigitalCanada.html',
+    fr: '../digital-france/DigitalFrance.html',
+    ch: '../digital-switzerland/DigitalSwitzerland.html',
+    us: '../digital-usa/DigitalUsa.html'
+  };
+
+  var DIGITAL_SERVICE_MAP = {
+    ca: {
+      'digital-service-software/DigitalServiceSoftware.html': 'digital-ca-software/DigitalCaSoftware.html',
+      'digital-service-mobile/DigitalServiceMobile.html': 'digital-ca-mobile/DigitalCaMobile.html',
+      'digital-service-web-ux/DigitalServiceWebUx.html': 'digital-ca-web-ux/DigitalCaWebUx.html',
+      'digital-service-marketing-seo/DigitalServiceMarketingSeo.html': 'digital-ca-marketing-seo/DigitalCaMarketingSeo.html',
+      'digital-service-api-integration/DigitalServiceApiIntegration.html': 'digital-ca-api-integration/DigitalCaApiIntegration.html',
+      'digital-service-it-consulting/DigitalServiceItConsulting.html': 'digital-ca-it-consulting/DigitalCaItConsulting.html'
+    },
+    fr: {
+      'digital-service-software/DigitalServiceSoftware.html': 'digital-fr-software/DigitalFrSoftware.html',
+      'digital-service-mobile/DigitalServiceMobile.html': 'digital-fr-mobile/DigitalFrMobile.html',
+      'digital-service-web-ux/DigitalServiceWebUx.html': 'digital-fr-web-ux/DigitalFrWebUx.html',
+      'digital-service-marketing-seo/DigitalServiceMarketingSeo.html': 'digital-fr-marketing-seo/DigitalFrMarketingSeo.html',
+      'digital-service-api-integration/DigitalServiceApiIntegration.html': 'digital-fr-api-integration/DigitalFrApiIntegration.html',
+      'digital-service-it-consulting/DigitalServiceItConsulting.html': 'digital-fr-it-consulting/DigitalFrItConsulting.html'
+    },
+    ch: {
+      'digital-service-software/DigitalServiceSoftware.html': 'digital-ch-software/DigitalChSoftware.html',
+      'digital-service-mobile/DigitalServiceMobile.html': 'digital-ch-mobile/DigitalChMobile.html',
+      'digital-service-web-ux/DigitalServiceWebUx.html': 'digital-ch-web-ux/DigitalChWebUx.html',
+      'digital-service-marketing-seo/DigitalServiceMarketingSeo.html': 'digital-ch-marketing-seo/DigitalChMarketingSeo.html',
+      'digital-service-api-integration/DigitalServiceApiIntegration.html': 'digital-ch-api-integration/DigitalChApiIntegration.html',
+      'digital-service-it-consulting/DigitalServiceItConsulting.html': 'digital-ch-it-consulting/DigitalChItConsulting.html'
+    },
+    us: {
+      'digital-service-software/DigitalServiceSoftware.html': 'digital-us-software/DigitalUsSoftware.html',
+      'digital-service-mobile/DigitalServiceMobile.html': 'digital-us-mobile/DigitalUsMobile.html',
+      'digital-service-web-ux/DigitalServiceWebUx.html': 'digital-us-web-ux/DigitalUsWebUx.html',
+      'digital-service-marketing-seo/DigitalServiceMarketingSeo.html': 'digital-us-marketing-seo/DigitalUsMarketingSeo.html',
+      'digital-service-api-integration/DigitalServiceApiIntegration.html': 'digital-us-api-integration/DigitalUsApiIntegration.html',
+      'digital-service-it-consulting/DigitalServiceItConsulting.html': 'digital-us-it-consulting/DigitalUsItConsulting.html'
+    }
+  };
+
+  function detectCountryFromPath() {
+    var p = (window.location.pathname || '').toLowerCase();
+    if (p.indexOf('canada-home') !== -1 || p.indexOf('/service-') !== -1 || p.indexOf('digital-canada') !== -1 || p.indexOf('digital-ca-') !== -1) return 'ca';
+    if (p.indexOf('france-home') !== -1 || p.indexOf('france-service-') !== -1 || p.indexOf('digital-france') !== -1 || p.indexOf('digital-fr-') !== -1) return 'fr';
+    if (p.indexOf('switzerland-home') !== -1 || p.indexOf('switzerland-service-') !== -1 || p.indexOf('ch-service-') !== -1 || p.indexOf('digital-switzerland') !== -1 || p.indexOf('digital-ch-') !== -1) return 'ch';
+    if (p.indexOf('usa-home') !== -1 || p.indexOf('us-service-') !== -1 || p.indexOf('digital-usa') !== -1 || p.indexOf('digital-us-') !== -1) return 'us';
+    return null;
+  }
+
+  var pageCountry = detectCountryFromPath();
+  if (pageCountry) {
+    try {
+      localStorage.setItem('navhyn_country', pageCountry);
+    } catch (e) {}
+    return;
+  }
+
+  // On shared pages (Contact, Careers, Insights, Use Cases), resolve active country
+  var params = new URLSearchParams(window.location.search);
+  var qCountry = (params.get('country') || '').toLowerCase();
+  var qService = (params.get('service') || '').toLowerCase();
+  if (!qCountry && /^digital-(ca|fr|ch|us)$/.test(qService)) {
+    qCountry = qService.split('-')[1];
+  }
+
+  var activeCountry = null;
+  if (qCountry === 'ca' || qCountry === 'fr' || qCountry === 'ch' || qCountry === 'us') {
+    activeCountry = qCountry;
+    try { localStorage.setItem('navhyn_country', activeCountry); } catch (e) {}
+  } else {
+    try { activeCountry = localStorage.getItem('navhyn_country'); } catch (e) {}
+  }
+
+  if (!activeCountry || !COUNTRY_HOME[activeCountry]) {
+    var lang = (navigator.language || '').toLowerCase();
+    if (lang.indexOf('fr-fr') === 0 || lang === 'fr') activeCountry = 'fr';
+    else if (lang.indexOf('ch') !== -1) activeCountry = 'ch';
+    else if (lang === 'en-us') activeCountry = 'us';
+    else activeCountry = 'ca';
+  }
+
+  var targetHome = COUNTRY_HOME[activeCountry];
+  var targetEor = COUNTRY_EOR[activeCountry];
+  var targetDigitalHub = COUNTRY_DIGITAL_HUB[activeCountry];
+  var dMap = DIGITAL_SERVICE_MAP[activeCountry] || {};
+
+  document.addEventListener('DOMContentLoaded', function () {
+    // Rewrite default Canada-home fallback links (outside explicit country selector navs)
+    document.querySelectorAll('a[href]').forEach(function (a) {
+      var href = a.getAttribute('href') || '';
+      // Skip explicit country switchers
+      if (a.closest('nav[aria-label="Country selector"], nav[aria-label="Country hubs"], nav[aria-label="Hubs pays Digital"], nav[aria-label="Country service equivalents"], nav[aria-label="Équivalents par pays"]')) {
+        return;
+      }
+      // Skip footer country list links (exact country name)
+      var txt = (a.textContent || '').trim();
+      if (a.closest('footer') && (txt === 'Canada' || txt === 'France' || txt === 'Switzerland' || txt === 'Suisse' || txt === 'USA')) {
+        return;
+      }
+
+      if (href === '../canada-home/CanadaHome.html') {
+        a.setAttribute('href', targetHome);
+      } else if (href === '../canada-home/CanadaHome.html#services') {
+        a.setAttribute('href', targetDigitalHub);
+      } else if (href === '../service-eor/ServiceEor.html') {
+        a.setAttribute('href', targetEor);
+      } else {
+        Object.keys(dMap).forEach(function (gen) {
+          if (href.indexOf(gen) !== -1) {
+            a.setAttribute('href', href.replace(gen, dMap[gen]));
+          }
+        });
+      }
+    });
+
+    // Contact page country & service auto-selection
+    var countrySel = document.getElementById('contact-country');
+    if (countrySel && !params.get('country')) {
+      countrySel.value = activeCountry;
+    }
+    var serviceSel = document.getElementById('contact-service');
+    if (serviceSel && /^digital-(ca|fr|ch|us)$/.test(qService)) {
+      serviceSel.value = 'digital-software';
+    }
+    if ((activeCountry === 'fr' || activeCountry === 'ch') && !params.get('lang') && typeof window.setLang === 'function') {
+      window.setLang('fr');
+    }
+  });
+})();
+</script>
+
+
+</body></html>
